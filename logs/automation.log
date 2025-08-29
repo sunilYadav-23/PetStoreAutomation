@@ -1,0 +1,26 @@
+20:04:36.969 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\workPace\PetStoreAutomation\testng.xml
+
+20:04:37.703 [main] INFO  test.UserTests - ********** Creating user  ***************
+20:04:42.149 [main] INFO  test.UserTests - ********** User is created  ***************
+20:04:42.695 [main] INFO  test.UserTests - ********** Reading User Info ***************
+20:04:44.277 [main] INFO  test.UserTests - ********** Reading User Info ***************
+20:04:45.788 [main] INFO  test.UserTests - ********** User info is displayed ***************
+20:04:46.298 [main] INFO  test.UserTests - ********** Updating User ***************
+20:04:48.040 [main] INFO  test.UserTests - ********** User Updated ***************
+20:04:48.551 [main] INFO  test.UserTests - ********** Deleting User ***************
+20:04:52.443 [main] INFO  test.UserTests - ********** User Deleted ***************
+20:06:11.711 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\workPace\PetStoreAutomation\testng.xml
+
+20:06:12.428 [main] INFO  test.UserTests2 - ********** Creating user  ***************
+20:06:17.075 [main] INFO  test.UserTests2 - ********** User is created  ***************
+20:06:17.639 [main] INFO  test.UserTests2 - ********** Reading User Info ***************
+20:06:19.283 [main] INFO  test.UserTests2 - ********** User info is displayed ***************
+20:06:19.791 [main] INFO  test.UserTests2 - ********** Updating User ***************
+20:06:21.432 [main] INFO  test.UserTests2 - ********** User Updated ***************
+20:06:21.953 [main] INFO  test.UserTests2 - ********** Deleting User ***************
+20:06:25.627 [main] INFO  test.UserTests2 - ********** User Deleted ***************
+20:08:37.832 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\workPace\PetStoreAutomation\testng.xml
+
